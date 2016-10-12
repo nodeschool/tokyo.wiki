@@ -1,1 +1,1 @@
-Welcome to the tokyo wiki!
+ページの Google Map に貼るマップの出し方：
